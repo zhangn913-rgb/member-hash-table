@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="src/MemberHashTable.vcxproj" Id="a8649f39-dff5-4581-ab1e-851b97da16f7" />
+</Solution>

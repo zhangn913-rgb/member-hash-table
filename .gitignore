@@ -1,0 +1,28 @@
+# Local member records and incomplete writes
+members.txt
+members.txt.*
+mem*.tmp
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.VC.db
+*.ipch
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+Win32/
+build/
+out/
+dist/
+*.exe
+*.obj
+*.pdb
+*.ilk
+*.zip
+
+# Python smoke tests
+__pycache__/
+*.pyc
